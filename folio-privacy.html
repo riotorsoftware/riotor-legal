@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Folio: RSS Reader</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f4ec;
+      --surface: #ffffff;
+      --ink: #132033;
+      --muted: #4b5563;
+      --accent: #386096;
+      --terracotta: #c84b31;
+      --border: #e5ddd0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111927;
+        --surface: #182336;
+        --ink: #f3efe6;
+        --muted: #b0bac9;
+        --accent: #7aa7e0;
+        --terracotta: #e07a5f;
+        --border: #2a3952;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+    h2 {
+      color: var(--accent);
+      margin-top: 0;
+      font-size: 1.15rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 18px 0;
+    }
+    code {
+      color: var(--terracotta);
+      font-size: 0.92em;
+    }
+    a {
+      color: var(--accent);
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+    li + li {
+      margin-top: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy — Folio: RSS Reader</h1>
+  <div class="meta">
+    <strong>Last updated:</strong> December 7, 2026<br />
+    <strong>Application:</strong> Folio: RSS Reader (<code>es.riotor.folio</code>)<br />
+    <strong>Developer:</strong> Riotor Software &middot; <a href="mailto:riotorsoftware@gmail.com">riotorsoftware@gmail.com</a>
+  </div>
+
+  <div class="card">
+    <h2>1. Local-First Data Storage</h2>
+    <p>Folio is built around privacy and local ownership. Your subscribed RSS/Atom feeds, folder organization, saved bookmarks, cached article content, and reading preferences are stored locally on your device.</p>
+    <p>Riotor Software does not operate central tracking servers and does not collect, profile, or sell your reading history.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Network Requests &amp; Self-Hosted Sync</h2>
+    <ul>
+      <li><strong>RSS/Atom feeds:</strong> When refreshing feeds or loading full article text, Folio connects directly from your device to the feed URLs you choose to follow.</li>
+      <li><strong>FreshRSS (optional):</strong> If you connect a self-hosted FreshRSS server, your server URL and authentication credentials are encrypted locally on your device using Android security APIs and transmitted exclusively to the server you configured.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Subscriptions &amp; Payment Processing</h2>
+    <p>Optional <strong>Folio Pro</strong> subscriptions are processed securely through <strong>Google Play Billing</strong> and managed via <strong>RevenueCat</strong> (<code>com.revenuecat.purchases</code>) solely to validate subscription status and unlock Pro entitlements across installs.</p>
+    <p>Riotor Software never receives or stores your credit card or payment account details. For purchase verification, RevenueCat processes an anonymous app user identifier and Google Play purchase tokens in accordance with <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Data We Do NOT Collect</h2>
+    <ul>
+      <li>No third-party advertising SDKs or behavioral ad identifiers.</li>
+      <li>No access to precise GPS location, contacts, microphone, camera, or personal photos.</li>
+      <li>No sale or sharing of personal data with data brokers.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>5. App Permissions</h2>
+    <ul>
+      <li><code>INTERNET</code>: Required to download subscribed RSS/Atom feeds, article thumbnails, and sync with your FreshRSS server.</li>
+      <li><code>POST_NOTIFICATIONS</code>: Used only if you enable background sync notifications for new articles.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>6. Data Retention, Deletion &amp; Contact</h2>
+    <p>You stay in full control of your data at all times: you can clear cached articles, export/delete feeds, log out of FreshRSS inside Settings, or uninstall the application to remove all local data.</p>
+    <p>If you have any questions about this Privacy Policy or wish to request assistance regarding subscription records, contact Riotor Software at <a href="mailto:riotorsoftware@gmail.com">riotorsoftware@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
